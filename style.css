@@ -1,0 +1,55 @@
+* {
+    font-family: "Roboto", sans-serif;
+}
+.navbar {
+    box-shadow: 0px 0px 10px rgb(71, 71, 71);
+}
+.navbar-bg {
+    background-color: rgb(247, 241, 230);
+}
+.navbar-toggler {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+input[type="search"]:focus {
+    border-color: rgb(137, 135, 135) !important;
+    box-shadow: 0 0 5px rgb(125, 125, 125);
+    outline: none;
+}
+.home-bg {
+    background: linear-gradient(to right, rgb(63, 63, 63), rgb(29, 29, 29));
+}
+.color-white {
+    color: white;
+}
+.fs-custom {
+    font-size: calc(1.575rem + 1.8vw) !important;
+}
+.overflow-hidden {
+    overflow: hidden;
+}
+.contact-bg {
+    background: linear-gradient(to right, rgb(226, 224, 224), rgb(187, 183, 183));
+}
+.contact-box {
+    background-color: rgb(247, 241, 230);
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+input[type="text"]:focus {
+    border-color: rgb(137, 135, 135) !important;
+    box-shadow: 0 0 5px rgb(125, 125, 125);
+    outline: none;
+}
+.form-control {
+    border-color: black !important;
+}
+.form-control:focus {
+    border-color: rgb(137, 135, 135) !important;
+    box-shadow: 0 0 5px rgb(125, 125, 125);
+}
+.icons {
+    width: 50px;
+    filter: brightness(0) invert(1);
+}
